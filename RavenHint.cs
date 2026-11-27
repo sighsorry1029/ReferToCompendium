@@ -216,7 +216,7 @@ internal static class RavenHint
         _bubble.localRotation = Quaternion.identity;
         _text.enableAutoSizing = false;
         _text.textWrappingMode = TextWrappingModes.Normal;
-        _text.overflowMode = TextOverflowModes.Ellipsis;
+        _text.overflowMode = TextOverflowModes.Truncate;
         _text.alignment = TextAlignmentOptions.Right;
         _text.maxVisibleCharacters = int.MaxValue;
         _text.maxVisibleWords = int.MaxValue;

@@ -25,8 +25,8 @@ $manifestPath = Join-Path $project 'Thunderstore\manifest.json'
 $manifest = Get-Content -LiteralPath $manifestPath -Raw -Encoding UTF8 | ConvertFrom-Json
 if ($manifest.name -ne $metadata.Name) { throw 'Manifest name must match the plugin assembly name.' }
 if ([string]::IsNullOrWhiteSpace($manifest.description)) { throw 'Manifest description is empty.' }
-if (@($manifest.dependencies) -notcontains 'denikson-BepInExPack_Valheim-5.4.2351') {
-    throw 'Manifest is missing denikson-BepInExPack_Valheim-5.4.2351.'
+if (@($manifest.dependencies) -notcontains 'denikson-BepInExPack_Valheim-5.4.2360') {
+    throw 'Manifest is missing denikson-BepInExPack_Valheim-5.4.2360.'
 }
 # The built DLL is the version source. Do not rewrite the source manifest while building.
 $manifest.version_number = $version

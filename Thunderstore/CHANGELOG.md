@@ -1,3 +1,9 @@
+## 1.0.3
+
+- Fix repeated missing-ellipsis font warnings when the status effect HUD updates. Long effect names and timers are now clipped at the edge of their text area.
+- Apply the same clipping to the raven hint and the Compendium title shown while dragging.
+- Update the BepInExPack Valheim dependency to 5.4.2360.
+
 ## 1.0.2
 
 - Replace the edit controls with always-available title dragging, automatic saving, and edge scrolling.

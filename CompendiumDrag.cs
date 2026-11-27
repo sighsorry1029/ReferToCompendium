@@ -234,7 +234,7 @@ internal sealed partial class CompendiumController
         label.fontSize = source.fontSize;
         label.fontStyle = source.fontStyle;
         label.textWrappingMode = TextWrappingModes.NoWrap;
-        label.overflowMode = TextOverflowModes.Ellipsis;
+        label.overflowMode = TextOverflowModes.Truncate;
         label.alignment = TextAlignmentOptions.MidlineLeft;
         label.color = new Color(1f, 0.78f, 0.4f);
         label.raycastTarget = false;

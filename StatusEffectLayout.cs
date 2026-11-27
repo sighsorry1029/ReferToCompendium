@@ -363,7 +363,7 @@ internal static class StatusEffectLayout
             Target.fontSizeMax = fontSize;
             Target.alignment = TextAlignmentOptions.MidlineLeft;
             Target.textWrappingMode = TextWrappingModes.NoWrap;
-            Target.overflowMode = TextOverflowModes.Ellipsis;
+            Target.overflowMode = TextOverflowModes.Truncate;
             Target.margin = Vector4.zero;
         }
 
